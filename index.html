@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<title>🐾 Zoo Mağaza</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🐾 Zoo Mağaza</h1>
+<nav>
+<button onclick="filterCategory('all')">Bütün Məhsullar</button>
+<button onclick="filterCategory('heyvanlar')">🐾 Heyvanlar</button>
+<button onclick="filterCategory('qefes')">🏠 Qəfəs</button>
+<button onclick="filterCategory('akvarium')">🐠 Akvarium</button>
+<button onclick="filterCategory('dekor')">🪨 Dekor</button>
+<button onclick="filterCategory('yem')">🍖 Yemlər</button>
+<button onclick="showContact()">📞 Əlaqə</button>
+<button onclick="showAbout()">ℹ️ Haqqımızda</button>
+<button onclick="toggleCart()">🛒 Səbət</button>
+</nav>
+</header>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Axtar... (məs: doberman)">
+</div>
+
+<div class="grid" id="productGrid"></div>
+
+<div id="cart">
+<h2>🛒 Səbət</h2>
+<ul id="cartItems"></ul>
+<p id="total"></p>
+</div>
+
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal">
+<h3 id="modalName"></h3>
+<p id="modalInfo"></p>
+<button onclick="closeModal()">Bağla</button>
+</div>
+
+<div class="overlay" id="contactOverlay" style="display:none;"></div>
+<div class="modal" id="contactModal" style="display:none;">
+<h3>📞 Əlaqə</h3>
+<form id="contactForm">
+<input type="text" id="name" placeholder="Adınız" required><br><br>
+<input type="text" id="phone" placeholder="Telefon" required><br><br>
+<textarea id="message" placeholder="Mesajınız" required></textarea><br><br>
+<button type="submit">Göndər</button>
+</form>
+<p id="contactResult" style="color:green; display:none;">Sifarişiniz uğurla əlavə olundu!</p>
+<button onclick="closeContact()">Bağla</button>
+</div>
+
+<div class="overlay" id="aboutOverlay" style="display:none;"></div>
+<div class="modal" id="aboutModal" style="display:none;">
+<h3>ℹ️ Haqqımızda</h3>
+<p>Biz Zoo Mağaza olaraq yalnız ev heyvanları, qəfəs, akvarium dekorları və yem məhsulları təqdim edirik. Məqsədimiz sizə keyfiyyətli və sevimli heyvanları çatdırmaqdır.</p>
+<button onclick="closeAbout()">Bağla</button>
+</div>
+
+<footer>
+<p>© 2025 Zoo Mağaza</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
